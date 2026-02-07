@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Performer OS — Customer Support Edition</title>
+
+  <!-- Inter Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0b1c2d;
+      --gray: #4a4a4a;
+      --light-gray: #8a8a8a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Inter, sans-serif;
+      margin: 0;
+      background: #ffffff;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    section {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 20px;
+    }
+
+    h1, h2 {
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 24px;
+    }
+
+    p {
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    .hero {
+      padding-top: 120px;
+    }
+
+    .subheadline {
+      font-size: 18px;
+      max-width: 520px;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 28px;
+      background: var(--navy);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 4px;
+    }
+
+    .cta-sub {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--light-gray);
+    }
+
+    .two-col {
+      display: flex;
+      gap: 40px;
+    }
+
+    .col h3 {
+      color: var(--navy);
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-size: 24px;
+      margin: 16px 0 32px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--light-gray);
+      padding-bottom: 80px;
+    }
+
+    @media (max-width: 700px) {
+      .two-col {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<section class="hero">
+  <h1>Top Performer OS</h1>
+  <p class="subheadline">
+    Sound like your best day at work. Every day.<br>
+    High performance without cognitive overload.
+  </p>
+
+  <a href="#" class="cta">Get Early Access</a>
+  <div class="cta-sub">Limited pilot · One-time payment · Personal use</div>
+</section>
+
+<section>
+  <h2>Why Customer Support Feels Draining — Even When You’re Good at It</h2>
+  <p>Being good at Customer Support isn’t hard.<br>
+  Being consistently good, under pressure, every day — is.</p>
+
+  <p>Most CS roles aren’t exhausting because of customers.<br>
+  They’re exhausting because of decision fatigue.</p>
+
+  <p>Every shift means dozens of micro-decisions:</p>
+
+  <ul>
+    <li>How do I respond?</li>
+    <li>What tone is right here?</li>
+    <li>Do I resolve or escalate?</li>
+    <li>How do I follow up without making things worse?</li>
+  </ul>
+
+  <p>By the end of the day, it’s not the workload that drains you.<br>
+  It’s the thinking.</p>
+</section>
+
+<section>
+  <h2>Meet Top Performer OS</h2>
+  <p>
+    Top Performer OS is a decision-support system for Customer Support professionals.
+  </p>
+  <p>
+    It helps you respond with clarity, confidence, and consistency —
+    especially on busy or difficult days.
+  </p>
+  <p>
+    Not automation.<br>
+    Not scripts.<br>
+    A reliable way of working.
+  </p>
+</section>
+
+<section>
+  <h2>What You Get</h2>
+  <ul>
+    <li>Decision-ready prompts for real CS scenarios</li>
+    <li>Tone presets you can rely on when you’re tired or under pressure</li>
+    <li>Clear logic for when to resolve, escalate, or ask for more info</li>
+    <li>Follow-up structures that rebuild trust (without forcing reviews)</li>
+    <li>Internal notes & tagging templates that make you look senior</li>
+  </ul>
+</section>
+
+<section>
+  <h2>What Changes for You</h2>
+  <div class="two-col">
+    <div class="col">
+      <h3>Before</h3>
+      <p>overthinking replies<br>
+      inconsistent tone<br>
+      mental fatigue<br>
+      second-guessing decisions</p>
+    </div>
+
+    <div class="col">
+      <h3>After</h3>
+      <p>faster, calmer responses<br>
+      consistent tone<br>
+      lower cognitive load<br>
+      confidence under pressure</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Inside the Operating System</h2>
+  <p>
+    Tone OS — Speak right without thinking<br>
+    Decision OS — Resolve, Escalate, or Ask<br>
+    Pressure Mode — For bad days and angry customers<br>
+    Recovery Mode — Follow-ups without pressure<br>
+    Internal Clarity Layer — Notes & tags that make you look senior
+  </p>
+</section>
+
+<section>
+  <h2>Safe for Corporate Environments</h2>
+  <p>
+    Top Performer OS is designed for internal use.
+  </p>
+  <p>
+    It supports your thinking —
+    it doesn’t automate replies, bypass policies, or deploy anything externally.
+  </p>
+  <p>
+    Always align outputs with your company’s tone and guidelines.
+  </p>
+</section>
+
+<section>
+  <h2>Who This Is For</h2>
+  <p><strong>This OS is for you if:</strong></p>
+  <ul>
+    <li>you work in Customer Support or CX</li>
+    <li>you care about doing a good job</li>
+    <li>you feel mentally tired, not incompetent</li>
+    <li>you want consistency without burnout</li>
+  </ul>
+
+  <p><strong>This OS is not for you if:</strong></p>
+  <ul>
+    <li>you want shortcuts or automation</li>
+    <li>you don’t read customer messages carefully</li>
+    <li>you dislike structure</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Early Access</h2>
+  <div class="price">79 € — one-time payment</div>
+
+  <a href="#" class="cta">Get Early Access</a>
+  <div class="cta-sub">Personal use · Pilot phase · Limited seats</div>
+</section>
+
+<footer>
+  Top Performer OS — Customer Support Edition<br>
+  by Beldianu Systems
+</footer>
+
+</body>
+</html>
